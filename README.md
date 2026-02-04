@@ -1,16 +1,40 @@
-# first_project
+# Flutter UI Design 🎨
 
-A new Flutter project.
+👋 Hi, I'm **Ali Khalil**
 
-## Getting Started
+This repository contains a Flutter UI design project created for practice purposes.
+The main goal of this project is to improve my skills in building layouts and designing user interfaces using Flutter.
 
-This project is a starting point for a Flutter application.
+---
 
-A few resources to get you started if this is your first Flutter project:
+## 📌 Project Description
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+This project focuses only on UI design (screens & layouts) using Flutter widgets.  
+It does not include backend, APIs, or business logic yet, as I am still in the learning phase.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+---
+
+## ✨ What I Practiced
+
+- Flutter widgets basics  
+- UI layout design  
+- Rows, Columns, Containers  
+- Images and Fonts usage  
+- Clean and simple UI structure  
+
+---
+
+## 🛠️ Built With
+
+- Flutter  
+- Dart  
+
+---
+
+## 📚 Level
+
+Beginner – UI Practice
+
+---
+
+⭐ Always learning, always improving.
